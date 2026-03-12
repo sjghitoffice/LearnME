@@ -1,0 +1,122 @@
+{
+  "app": {
+    "title": "LearnME",
+    "tagline": "AR STEM Education",
+    "loading": "Loading simulation...",
+    "offline": "You are offline. Simulations are available from cache.",
+    "arNotSupported": "AR is not supported on this device. Showing 3D mode.",
+    "arNotAvailable": "AR not available",
+    "enter3D": "Open in 3D",
+    "enterAR": "Enter AR",
+    "exitAR": "Exit AR",
+    "reset": "Reset",
+    "play": "Play",
+    "pause": "Pause",
+    "back": "Back",
+    "settings": "Settings",
+    "language": "Language",
+    "highContrast": "High Contrast",
+    "reducedMotion": "Reduced Motion",
+    "soundEnabled": "Sound Effects"
+  },
+  "nav": {
+    "home": "Home",
+    "simulations": "Simulations",
+    "settings": "Settings"
+  },
+  "home": {
+    "welcome": "Welcome to LearnME",
+    "subtitle": "Explore science with interactive 3D and AR simulations",
+    "pickSimulation": "Choose a Simulation",
+    "featured": "Featured"
+  },
+  "simulations": {
+    "buildAnAtom": {
+      "title": "Build an Atom",
+      "description": "Add protons, neutrons, and electrons to build atoms of different elements.",
+      "category": "Chemistry"
+    },
+    "circuitBuilder": {
+      "title": "Circuit Builder",
+      "description": "Build electric circuits with batteries, wires, bulbs, and switches.",
+      "category": "Physics"
+    },
+    "statesOfMatter": {
+      "title": "States of Matter",
+      "description": "Explore solid, liquid, and gas phases by controlling temperature.",
+      "category": "Chemistry"
+    },
+    "waveOnString": {
+      "title": "Wave on a String",
+      "description": "Observe wave properties: amplitude, frequency, tension, and damping.",
+      "category": "Physics"
+    }
+  },
+  "atom": {
+    "protons": "Protons",
+    "neutrons": "Neutrons",
+    "electrons": "Electrons",
+    "element": "Element",
+    "symbol": "Symbol",
+    "massNumber": "Mass Number",
+    "charge": "Charge",
+    "stable": "Stable",
+    "unstable": "Unstable",
+    "neutral": "Neutral",
+    "ion": "Ion",
+    "bucket": "Particle Bucket",
+    "dragToAdd": "Drag to add",
+    "tapToRemove": "Tap to remove",
+    "proton": "Proton",
+    "neutron": "Neutron",
+    "electron": "Electron",
+    "unknown": "Unknown",
+    "hydrogen": "Hydrogen",
+    "helium": "Helium",
+    "lithium": "Lithium",
+    "beryllium": "Beryllium",
+    "boron": "Boron",
+    "carbon": "Carbon",
+    "nitrogen": "Nitrogen",
+    "oxygen": "Oxygen",
+    "fluorine": "Fluorine",
+    "neon": "Neon"
+  },
+  "circuit": {
+    "battery": "Battery",
+    "wire": "Wire",
+    "bulb": "Light Bulb",
+    "switch": "Switch",
+    "switchOpen": "Switch Open",
+    "switchClosed": "Switch Closed",
+    "circuitOpen": "Circuit Open",
+    "circuitClosed": "Circuit Closed",
+    "current": "Current",
+    "voltage": "Voltage",
+    "toolbox": "Components Toolbox",
+    "dragToPlace": "Drag to place"
+  },
+  "matter": {
+    "temperature": "Temperature",
+    "solid": "Solid",
+    "liquid": "Liquid",
+    "gas": "Gas",
+    "particles": "Particles",
+    "phase": "Phase",
+    "heat": "Heat",
+    "cool": "Cool"
+  },
+  "wave": {
+    "amplitude": "Amplitude",
+    "frequency": "Frequency",
+    "tension": "Tension",
+    "damping": "Damping",
+    "fixedEnd": "Fixed End",
+    "looseEnd": "Loose End",
+    "noEnd": "No End",
+    "oscillator": "Oscillator",
+    "manual": "Manual",
+    "oscillate": "Oscillate",
+    "pulse": "Pulse"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "app": {
+    "title": "LearnME",
+    "tagline": "Educación STEM en AR",
+    "loading": "Cargando simulación...",
+    "offline": "Estás sin conexión. Las simulaciones están disponibles desde caché.",
+    "arNotSupported": "AR no es compatible con este dispositivo. Mostrando modo 3D.",
+    "arNotAvailable": "AR no disponible",
+    "enter3D": "Abrir en 3D",
+    "enterAR": "Entrar en AR",
+    "exitAR": "Salir de AR",
+    "reset": "Reiniciar",
+    "play": "Reproducir",
+    "pause": "Pausar",
+    "back": "Volver",
+    "settings": "Ajustes",
+    "language": "Idioma",
+    "highContrast": "Alto Contraste",
+    "reducedMotion": "Movimiento Reducido",
+    "soundEnabled": "Efectos de Sonido"
+  },
+  "nav": {
+    "home": "Inicio",
+    "simulations": "Simulaciones",
+    "settings": "Ajustes"
+  },
+  "home": {
+    "welcome": "Bienvenido a LearnME",
+    "subtitle": "Explora la ciencia con simulaciones 3D y AR interactivas",
+    "pickSimulation": "Elige una Simulación",
+    "featured": "Destacados"
+  },
+  "simulations": {
+    "buildAnAtom": {
+      "title": "Construye un Átomo",
+      "description": "Añade protones, neutrones y electrones para construir átomos de diferentes elementos.",
+      "category": "Química"
+    },
+    "circuitBuilder": {
+      "title": "Constructor de Circuitos",
+      "description": "Construye circuitos eléctricos con baterías, cables, bombillas e interruptores.",
+      "category": "Física"
+    },
+    "statesOfMatter": {
+      "title": "Estados de la Materia",
+      "description": "Explora las fases sólida, líquida y gaseosa controlando la temperatura.",
+      "category": "Química"
+    },
+    "waveOnString": {
+      "title": "Onda en una Cuerda",
+      "description": "Observa las propiedades de las ondas: amplitud, frecuencia, tensión y amortiguación.",
+      "category": "Física"
+    }
+  },
+  "atom": {
+    "protons": "Protones",
+    "neutrons": "Neutrones",
+    "electrons": "Electrones",
+    "element": "Elemento",
+    "symbol": "Símbolo",
+    "massNumber": "Número de Masa",
+    "charge": "Carga",
+    "stable": "Estable",
+    "unstable": "Inestable",
+    "neutral": "Neutro",
+    "ion": "Ión",
+    "bucket": "Cubo de Partículas",
+    "dragToAdd": "Arrastra para añadir",
+    "tapToRemove": "Toca para quitar",
+    "proton": "Protón",
+    "neutron": "Neutrón",
+    "electron": "Electrón",
+    "unknown": "Desconocido",
+    "hydrogen": "Hidrógeno",
+    "helium": "Helio",
+    "lithium": "Litio",
+    "beryllium": "Berilio",
+    "boron": "Boro",
+    "carbon": "Carbono",
+    "nitrogen": "Nitrógeno",
+    "oxygen": "Oxígeno",
+    "fluorine": "Flúor",
+    "neon": "Neón"
+  },
+  "circuit": {
+    "battery": "Batería",
+    "wire": "Cable",
+    "bulb": "Bombilla",
+    "switch": "Interruptor",
+    "switchOpen": "Interruptor Abierto",
+    "switchClosed": "Interruptor Cerrado",
+    "circuitOpen": "Circuito Abierto",
+    "circuitClosed": "Circuito Cerrado",
+    "current": "Corriente",
+    "voltage": "Voltaje",
+    "toolbox": "Caja de Componentes",
+    "dragToPlace": "Arrastra para colocar"
+  },
+  "matter": {
+    "temperature": "Temperatura",
+    "solid": "Sólido",
+    "liquid": "Líquido",
+    "gas": "Gas",
+    "particles": "Partículas",
+    "phase": "Fase",
+    "heat": "Calentar",
+    "cool": "Enfriar"
+  },
+  "wave": {
+    "amplitude": "Amplitud",
+    "frequency": "Frecuencia",
+    "tension": "Tensión",
+    "damping": "Amortiguación",
+    "fixedEnd": "Extremo Fijo",
+    "looseEnd": "Extremo Suelto",
+    "noEnd": "Sin Extremo",
+    "oscillator": "Oscilador",
+    "manual": "Manual",
+    "oscillate": "Oscilar",
+    "pulse": "Pulso"
+  }
+}
